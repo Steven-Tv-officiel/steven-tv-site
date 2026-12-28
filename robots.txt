@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steven-tv-officiel.github.io/steven-tv-site/sitemap.xml
